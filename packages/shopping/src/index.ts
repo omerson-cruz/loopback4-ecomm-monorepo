@@ -29,7 +29,8 @@ if (require.main === module) {
       protocol: 'http',
       key: '',
       cert: '',
-      host: process.env.HOST,
+      // host: process.env.HOST,
+      host: '127.0.0.1',
       ciphers: [],
       cors: {
         origin: [],

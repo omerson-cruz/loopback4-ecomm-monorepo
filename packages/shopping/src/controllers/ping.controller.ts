@@ -45,6 +45,8 @@ export class PingController {
     },
   })
   ping(): object {
+    console.log('Ping Controller()');
+
     // Reply with a greeting, the current time, the url, and request headers
     return {
       greeting: 'Hello from LoopBack',
